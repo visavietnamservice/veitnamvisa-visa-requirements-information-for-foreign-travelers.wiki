@@ -45,7 +45,7 @@ Once you submit the visa application, you'll get a confirmation email from the t
 
 Other visa requirement for Vietnam along with regulations that you ought to know
 
-Besides the mentioned requirements for Vietnam tourist visa (QUORA) for the visa entry in Vietnam, there are other rules that you should understand. Mentioned below are the regulations you must know about before obtaining a visa:
+Besides the mentioned [requirements for Vietnam tourist visa](https://vietnamvisainfo.quora.com/Visa-Requirement-Vietnam) (QUORA) for the visa entry in Vietnam, there are other rules that you should understand. Mentioned below are the regulations you must know about before obtaining a visa:
 
 •	The use of Vietnam visa from embassy and also VOAs
 
@@ -63,4 +63,4 @@ You could just be exempted from getting along with following the Vietnam visa re
 
 Young kids aged 14 and under don't need to apply for a visa for Vietnam since they can use their parents’ visas. They simply have to provide their details with their visa and passport photos. Newborns, on the contrary, could get into Vietnam without having pictures plus visa.
 
-These are the ways to acquire a visa to Vietnam and their requisites. So as to find out further details about Vietnam travel visa requirements (GITHUB), you can come visit Green Visa official website right now!
+These are the ways to acquire a visa to Vietnam and their requisites. So as to find out further details about [Vietnam travel visa requirements](https://github.com/visavietnamservice/veitnamvisa-visa-requirements-information-for-foreign-travelers/wiki/Visa-Requirements-Of-Vietnam---How-To-Get-A-Valid-Visa-Vietnam%3F) (GITHUB), you can come visit Green Visa official website right now!
